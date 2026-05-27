@@ -1,0 +1,43 @@
+nifty500-momentum-radar-streamlit-v2/
+├── app.py
+├── README.md
+├── DEPLOYMENT_GUIDE.md
+├── PROJECT_STRUCTURE.txt
+├── requirements.txt
+├── packages.txt
+├── .streamlit/
+│   ├── config.toml
+│   └── secrets.toml.example
+├── components/
+│   ├── __init__.py
+│   ├── styles.py
+│   ├── auth.py
+│   ├── tables.py
+│   ├── charts.py
+│   └── widgets.py
+├── pages/
+│   ├── __init__.py
+│   ├── 1_Qullamaggie.py
+│   ├── 2_Minervini.py
+│   ├── 3_ONeil.py
+│   ├── 4_Consensus.py
+│   ├── 5_Backtesting.py
+│   ├── 6_Custom_Scanner.py
+│   └── 7_Admin.py
+├── services/
+│   ├── __init__.py
+│   ├── config.py
+│   ├── universe.py
+│   ├── data_connectors.py
+│   ├── indicators.py
+│   ├── scanners.py
+│   ├── repository.py
+│   ├── exporters.py
+│   ├── alerts.py
+│   ├── backtest.py
+│   └── sample_data.py
+├── sql/
+│   ├── schema.sql
+│   └── materialized_views.sql
+└── .github/workflows/
+    └── daily_refresh.yml
